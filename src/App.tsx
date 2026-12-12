@@ -15,7 +15,11 @@ import Footer from "./sections/footer/Footer";
 
 
 export default function App() {
-  const appname = import.meta.env.VITE_PORTOFOLIO_NAME || "Portfolio";
+  const appname = import.meta.env.VITE_API_NAME;
+  const me_contact = import.meta.env.VITE_API_ME_CONTACT
+  const me_email = import.meta.env.VITE_API_ME_EMAIL
+  const me_cv_link = import.meta.env.VITE_API_ME_CV_LINK
+
 
   const [isLoading, setIsLoading] = useState(
     () => document.readyState !== "complete"
@@ -62,7 +66,7 @@ export default function App() {
         <Projects />
         <Experience />
         <Education />
-        <Contact />
+        <Contact contact={me_contact} email={me_email} />
         <Footer />
 
         {/* Portfolio sections */}

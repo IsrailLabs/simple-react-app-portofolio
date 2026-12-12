@@ -9,18 +9,24 @@ import {
   MessageCircle,
 } from "lucide-react";
 
-const contactDetails = [
+
+type ContactProp = {
+  contact : string;
+  email : string;
+}
+const Contact = ({contact,email}:ContactProp) => {
+  const contactDetails = [
   {
     icon: Mail,
     label: "Email Address",
-    value: "your-email@example.com",
+    value: email,
     href: "mailto:your-email@example.com",
   },
   {
     icon: Phone,
     label: "Phone Number",
-    value: "+91 00000 00000",
-    href: "tel:+910000000000",
+    value: contact,
+    href: `tel:+91 ${contact}`,
   },
   {
     icon: MapPin,
@@ -29,8 +35,6 @@ const contactDetails = [
     href: null,
   },
 ];
-
-const Contact = () => {
   const [formData, setFormData] = useState({
     name: "",
     email: "",

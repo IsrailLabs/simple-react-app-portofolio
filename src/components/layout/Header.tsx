@@ -11,7 +11,7 @@ type HeaderPropType = {
 };
 
 export default function Header({
-  appname = "Portfolio",
+  appname = "No Name",
 }: HeaderPropType) {
   return (
     <motion.header
