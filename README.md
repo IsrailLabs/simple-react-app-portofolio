@@ -10,7 +10,7 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-Modern_UI-20232A?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC)](https://tailwindcss.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-20232A?style=for-the-badge)](LICENSE)
 
-[Live Demo](https://simple-react-app-portofolio.vercel.app/) · [Report Bug](#) · [Request Feature](#)
+[Live Demo](https://israilansari.vercel.app/) · [Report Bug](#) · [Request Feature](#)
 
 </div>
 
