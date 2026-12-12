@@ -45,7 +45,7 @@ A fast, minimalist single-page portfolio built with **React** and **TypeScript**
 | **Styling** | Tailwind CSS / Modern CSS3 |
 | **Deployment** | Vercel / Netlify / GitHub Pages |
 
----
+--
 
 ## Getting Started
 
