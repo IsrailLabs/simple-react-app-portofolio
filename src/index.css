@@ -1,0 +1,374 @@
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* =========================================
+   01. LIGHT THEME
+========================================= */
+
+:root {
+  color-scheme: light;
+
+  /* Brand Colors */
+  --color-primary: #7057e8;
+  --color-secondary: #68738a;
+
+  /* Page Colors */
+  --color-background: #faf9ff;
+  --color-foreground: #19172a;
+
+  /* Component Colors */
+  --color-surface: #ffffff;
+  --color-surface-hover: #f3f0ff;
+  --color-muted: #efedf6;
+  --color-accent: #eeeaff;
+
+  /* Text Colors */
+  --color-text-primary: #19172a;
+  --color-text-secondary: #68738a;
+  --color-text-muted: #9692aa;
+  --color-text-inverse: #ffffff;
+
+  /* Link Colors */
+  --color-link: #7057e8;
+  --color-link-hover: #5036c4;
+  --color-link-active: #432ba9;
+  --color-link-visited: #8856c9;
+
+  /* Button Colors */
+  --color-button: #7057e8;
+  --color-button-text: #ffffff;
+  --color-button-hover: #5b42d0;
+  --color-button-active: #4932b5;
+  --color-button-disabled: #d8d4e5;
+  --color-button-disabled-text: #89849c;
+
+  /* Secondary Button */
+  --color-button-secondary: #efedf6;
+  --color-button-secondary-text: #302b46;
+  --color-button-secondary-hover: #e3dff0;
+
+  /* Border Colors */
+  --color-border: #e7e3f0;
+  --color-border-hover: #c9c0e2;
+  --color-border-focus: #7057e8;
+
+  /* Form / Input Colors */
+  --color-input: #ffffff;
+  --color-input-text: #19172a;
+  --color-input-placeholder: #9692aa;
+  --color-input-border: #ded9eb;
+  --color-input-focus: #7057e8;
+
+  /* Feedback Colors */
+  --color-success: #15966a;
+  --color-warning: #c88725;
+  --color-danger: #dc5264;
+  --color-info: #2998c7;
+
+  /* Feedback Backgrounds */
+  --color-success-bg: #eaf8f1;
+  --color-warning-bg: #fff6e7;
+  --color-danger-bg: #fff0f1;
+  --color-info-bg: #eaf7fc;
+
+  /* Focus / Selection */
+  --color-ring: #927df2;
+  --color-selection: #dcd5ff;
+  --color-selection-text: #30205f;
+
+  /* Overlay */
+  --color-overlay: rgb(20 15 40 / 55%);
+}
+
+/* =========================================
+   02. DARK THEME
+========================================= */
+
+.dark {
+  color-scheme: dark;
+
+  /* Brand Colors */
+  --color-primary: #a99aff;
+  --color-secondary: #a3a0b8;
+
+  /* Page Colors */
+  --color-background: #0d0b18;
+  --color-foreground: #f5f2ff;
+
+  /* Component Colors */
+  --color-surface: #171426;
+  --color-surface-hover: #211c37;
+  --color-muted: #211d33;
+  --color-accent: #282044;
+
+  /* Text Colors */
+  --color-text-primary: #f5f2ff;
+  --color-text-secondary: #b7b2cc;
+  --color-text-muted: #858098;
+  --color-text-inverse: #171426;
+
+  /* Link Colors */
+  --color-link: #b5a7ff;
+  --color-link-hover: #d0c7ff;
+  --color-link-active: #e1dbff;
+  --color-link-visited: #d1a5ff;
+
+  /* Button Colors */
+  --color-button: #8069ed;
+  --color-button-text: #ffffff;
+  --color-button-hover: #927df5;
+  --color-button-active: #6d56d6;
+  --color-button-disabled: #39334e;
+  --color-button-disabled-text: #89839f;
+
+  /* Secondary Button */
+  --color-button-secondary: #29243d;
+  --color-button-secondary-text: #e9e5fa;
+  --color-button-secondary-hover: #39314f;
+
+  /* Border Colors */
+  --color-border: #302a43;
+  --color-border-hover: #494060;
+  --color-border-focus: #a99aff;
+
+  /* Form / Input Colors */
+  --color-input: #171426;
+  --color-input-text: #f5f2ff;
+  --color-input-placeholder: #858098;
+  --color-input-border: #39334e;
+  --color-input-focus: #a99aff;
+
+  /* Feedback Colors */
+  --color-success: #4bd6a0;
+  --color-warning: #f5bd62;
+  --color-danger: #ff7889;
+  --color-info: #65c9ed;
+
+  /* Feedback Backgrounds */
+  --color-success-bg: #142e29;
+  --color-warning-bg: #332718;
+  --color-danger-bg: #351d2a;
+  --color-info-bg: #172b3a;
+
+  /* Focus / Selection */
+  --color-ring: #a99aff;
+  --color-selection: #51418c;
+  --color-selection-text: #ffffff;
+
+  /* Overlay */
+  --color-overlay: rgb(0 0 0 / 75%);
+}
+
+/* =========================================
+   03. TAILWIND CSS THEME REGISTRATION
+========================================= */
+
+@theme inline {
+  /* Brand */
+  --color-primary: var(--color-primary);
+  --color-secondary: var(--color-secondary);
+
+  /* Page */
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-foreground);
+
+  /* Components */
+  --color-surface: var(--color-surface);
+  --color-surface-hover: var(--color-surface-hover);
+  --color-muted: var(--color-muted);
+  --color-accent: var(--color-accent);
+
+  /* Text */
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-inverse: var(--color-text-inverse);
+
+  /* Links */
+  --color-link: var(--color-link);
+  --color-link-hover: var(--color-link-hover);
+  --color-link-active: var(--color-link-active);
+  --color-link-visited: var(--color-link-visited);
+
+  /* Buttons */
+  --color-button: var(--color-button);
+  --color-button-text: var(--color-button-text);
+  --color-button-hover: var(--color-button-hover);
+  --color-button-active: var(--color-button-active);
+  --color-button-disabled: var(--color-button-disabled);
+  --color-button-disabled-text: var(--color-button-disabled-text);
+
+  /* Secondary Button */
+  --color-button-secondary: var(--color-button-secondary);
+  --color-button-secondary-text: var(--color-button-secondary-text);
+  --color-button-secondary-hover: var(--color-button-secondary-hover);
+
+  /* Borders */
+  --color-border: var(--color-border);
+  --color-border-hover: var(--color-border-hover);
+  --color-border-focus: var(--color-border-focus);
+
+  /* Inputs */
+  --color-input: var(--color-input);
+  --color-input-text: var(--color-input-text);
+  --color-input-placeholder: var(--color-input-placeholder);
+  --color-input-border: var(--color-input-border);
+  --color-input-focus: var(--color-input-focus);
+
+  /* Feedback */
+  --color-success: var(--color-success);
+  --color-warning: var(--color-warning);
+  --color-danger: var(--color-danger);
+  --color-info: var(--color-info);
+
+  /* Feedback Backgrounds */
+  --color-success-bg: var(--color-success-bg);
+  --color-warning-bg: var(--color-warning-bg);
+  --color-danger-bg: var(--color-danger-bg);
+  --color-info-bg: var(--color-info-bg);
+
+  /* Focus / Selection */
+  --color-ring: var(--color-ring);
+  --color-selection: var(--color-selection);
+  --color-selection-text: var(--color-selection-text);
+
+  /* Overlay */
+  --color-overlay: var(--color-overlay);
+}
+
+/* =========================================
+   04. GLOBAL RESET
+========================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  @apply bg-background text-foreground;
+
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+
+  transition:
+    background-color 200ms ease,
+    color 200ms ease;
+}
+
+/* =========================================
+   05. GLOBAL ELEMENTS
+========================================= */
+
+/* Links */
+@layer base {
+  a {
+    color: var(--color-link);
+    transition: color 200ms ease;
+  }
+
+  a:hover {
+    color: var(--color-link-hover);
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+}
+
+/* Text Selection */
+::selection {
+  background: var(--color-selection);
+  color: var(--color-selection-text);
+}
+
+/* Scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-hover) var(--color-background);
+}
+
+/* Webkit Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-hover);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+/* =========================================
+   06. ACCESSIBILITY
+========================================= */
+
+:focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 3px;
+}
+
+/* =========================================
+   07. SMOOTH THEME TRANSITIONS
+========================================= */
+
+body,
+header,
+nav,
+main,
+section,
+article,
+aside,
+footer,
+button,
+input,
+textarea,
+select {
+  transition:
+    background-color 200ms ease,
+    color 200ms ease,
+    border-color 200ms ease;
+}
+
+/* =========================================
+   08. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
