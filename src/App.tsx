@@ -18,7 +18,6 @@ export default function App() {
   const appname = import.meta.env.VITE_API_NAME;
   const me_contact = import.meta.env.VITE_API_ME_CONTACT
   const me_email = import.meta.env.VITE_API_ME_EMAIL
-  const me_cv_link = import.meta.env.VITE_API_ME_CV_LINK
 
 
   const [isLoading, setIsLoading] = useState(
